@@ -2,10 +2,16 @@
 
 A free, open-source app for Windows that shows what fills your PC and helps you tidy it.
 
-- **Space map**: every folder and file is drawn as a box. The bigger the box, the more room it takes. Click a folder's box to go inside it.
+- **Space map**: a folder, one drive or the whole PC. Every folder and file is drawn as a box. The bigger the box, the more room it takes. Click a folder's box to go inside it.
 - **Junk**: temporary files, browser caches, graphics caches, crash reports, thumbnail caches, Windows Update leftovers, developer caches and old installers, with the size of each.
 - **Big files**: everything over 50 MB, sorted by size and kind.
 - **Old files**: files over 10 MB that haven't changed in a year.
+
+## Download
+
+Get `WinSweep_x.x.x_x64-setup.exe` from the [latest release](https://github.com/aarshabhpeeyush/WinSweep/releases/latest). Windows 10 and 11, 64-bit. No admin needed.
+
+The installer isn't signed yet, so Windows SmartScreen may warn you. Click "More info", then "Run anyway".
 
 ## Safety
 
