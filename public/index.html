@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WinSweep</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <img src="icon.svg" alt="">
+      <div><b>WinSweep</b><small>Declutter your PC</small></div>
+    </div>
+    <nav class="nav">
+      <button data-page="home" class="on"><i class="ic ic-home"></i><span>Overview</span></button>
+      <button data-page="map"><i class="ic ic-map"></i><span>Space map</span><em id="navMap"></em></button>
+      <button data-page="junk"><i class="ic ic-junk"></i><span>Junk</span><em id="navJunk"></em></button>
+      <button data-page="big"><i class="ic ic-big"></i><span>Big files</span></button>
+      <button data-page="old"><i class="ic ic-old"></i><span>Old files</span></button>
+    </nav>
+    <div class="side-card" id="sideMeasured" hidden>
+      <small>Measured</small>
+      <b id="sideRoot"></b>
+      <span class="mono" id="sideSize"></span>
+      <button class="link" id="sideRescan">Measure again</button>
+    </div>
+    <div class="side-foot">
+      <div class="bin"><i class="ic ic-bin"></i><div><small>Recycle Bin</small><span class="mono" id="binSize">…</span></div></div>
+      <small class="ver">1.0.0</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="band">
+      <div class="band-text"><h1 id="title">Overview</h1><p id="sub"></p></div>
+      <div class="band-tools" id="bandTools"></div>
+    </header>
+    <section class="page" id="page"></section>
+    <footer class="tray" id="tray" hidden>
+      <div class="tray-count"><b id="trayCount"></b><span class="mono" id="traySize"></span></div>
+      <button class="btn" id="trayList">See the list</button>
+      <button class="btn" id="trayClear">Untick all</button>
+      <button class="btn primary danger" id="trayGo">Move to Recycle Bin</button>
+    </footer>
+  </main>
+</div>
+
+<div class="veil" id="veil" hidden><div class="sheet" id="sheet"></div></div>
+<div class="toasts" id="toasts"></div>
+<div class="tip" id="tip" hidden></div>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>

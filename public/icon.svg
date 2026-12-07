@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+<radialGradient id="body" cx=".5" cy=".66" r=".74"><stop offset="0" stop-color="#c9f78a"/><stop offset=".55" stop-color="#4fb625"/><stop offset="1" stop-color="#1f6a10"/></radialGradient>
+<linearGradient id="hl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3f6d2"/></linearGradient>
+<linearGradient id="big" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff2c4"/><stop offset="1" stop-color="#ffc94a"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f4ffe0" stop-opacity=".9"/><stop offset="1" stop-color="#c9f78a" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect x="6" y="6" width="88" height="88" rx="22"/></clipPath>
+<filter id="sh" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="1.8" flood-color="#0d2a05" flood-opacity=".38"/></filter>
+<filter id="ish" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.4" stdDeviation="1.1" flood-color="#174d0a" flood-opacity=".55"/></filter>
+</defs>
+<g filter="url(#sh)"><rect x="6" y="6" width="88" height="88" rx="22" fill="url(#body)"/></g>
+<g clip-path="url(#c)">
+  <circle cx="50" cy="68" r="32" fill="url(#glow)"/>
+  <g filter="url(#ish)">
+    <rect x="21" y="27" width="32" height="46" rx="5" fill="url(#big)"/>
+    <rect x="56" y="27" width="23" height="22" rx="5" fill="url(#tile)"/>
+    <rect x="56" y="52" width="11" height="21" rx="4" fill="url(#tile)"/>
+    <rect x="70" y="52" width="9" height="10" rx="3" fill="url(#tile)"/>
+    <rect x="70" y="64.5" width="9" height="8.5" rx="3" fill="url(#tile)"/>
+  </g>
+  <path d="M27 36h20M27 41h13" stroke="#b77a00" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="50" cy="20" rx="44" ry="21" fill="url(#hl)"/>
+</g>
+<rect x="6" y="6" width="88" height="88" rx="22" fill="none" stroke="#174f0a" stroke-width="2.2"/>
+</svg>
